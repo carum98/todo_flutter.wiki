@@ -9,3 +9,5 @@ Linux
 Web
 [todo_flutter_web.zip](https://github.com/carum98/todo_flutter/files/12643885/todo_flutter_web.zip)
 
+Android
+[todo_flutter_android.zip](https://github.com/carum98/todo_flutter/files/12643911/todo_flutter_android.zip)
