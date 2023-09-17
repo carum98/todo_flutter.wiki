@@ -6,3 +6,6 @@ Windows
 Linux
 [todo_flutter_linux.zip](https://github.com/carum98/todo_flutter/files/12643840/todo_flutter_linux.zip)
 
+Web
+[todo_flutter_web.zip](https://github.com/carum98/todo_flutter/files/12643885/todo_flutter_web.zip)
+
